@@ -87,7 +87,7 @@ ocr.tesseract.store.language=Sprog
 ocr.tesseract.store.localPath=Lokal sti
 ocr.tesseract.store.actions=Handlinger
 ocr.tesseract.store.actions.remove=Fjern
-ocr.tesseract.store.actions.download=Download
+ocr.tesseract.store.actions.download=Hent
 
 ## Job messages
 ocr.tesseract.store.storeUpdate.finished=Opdateringen er færdig!
